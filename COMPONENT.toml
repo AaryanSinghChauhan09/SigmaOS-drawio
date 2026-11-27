@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-drawio"
+version = "0.1.0"
+category = "tools"
+description = "Draw.io diagram management for SigmaOS"
