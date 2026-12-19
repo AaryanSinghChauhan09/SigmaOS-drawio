@@ -1,6 +1,6 @@
 ---
 name: sigmaos-drawio-maintenance
-description: Maintain SigmaOS-drawio (system): Draw.io diagram management for SigmaOS
+description: "Maintain SigmaOS-drawio (system): Draw.io diagram management for SigmaOS"
 ---
 
 # SigmaOS-drawio Maintenance & Parity Skill
