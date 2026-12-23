@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-drawio"
 version = "0.1.0"
-category = "tools"
+category = "Applications"
 description = "Draw.io diagram management for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
