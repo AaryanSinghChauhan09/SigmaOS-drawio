@@ -1,6 +1,7 @@
 ## SigmaOS-drawio
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-drawio — Development Plan
 - [drawio_Wiki](drawio_Wiki.md) — SigmaOS-drawio Component Wiki
 
 ## Fleet
